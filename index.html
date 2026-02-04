@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container">
+        <div class="logo">
+          <h2>Portfolio</h2>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content modern">
+          <!-- Animated Background Elements -->
+          <div class="hero-background">
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+            <div class="bg-shape shape-3"></div>
+          </div>
+
+          <div class="hero-container">
+            <!-- Main Content - Left Side -->
+            <div class="hero-main">
+              <h1 class="hero-title">
+                <span class="title-line">Hello, I'm</span>
+                <span class="title-name"
+                  >Doaa <span class="name-accent">Hassanein</span></span
+                >
+              </h1>
+
+              <div class="hero-subtitle">
+                <span class="subtitle-text">Web Developer</span>
+                <span class="subtitle-emoji">💻</span>
+              </div>
+
+              <p class="hero-description">
+                I craft <span class="text-accent">beautiful</span> and
+                <span class="text-accent">functional</span> digital experiences
+                using modern technologies. Passionate about creating intuitive
+                interfaces that users love.
+              </p>
+
+              
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                  <span>View My Work</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-ghost">
+                  <span>Let's Connect</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Side Content -->
+            <div class="hero-right">
+              <!-- Animated Code Editor -->
+              <div class="code-editor">
+                <div class="editor-header">
+                  <div class="editor-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <span class="editor-title">portfolio.js</span>
+                </div>
+                <div class="editor-content">
+                  <pre><code class="language-javascript" style="text-align: left;">const developer = {
+  name: "Doaa Hassanein",
+  role: "Web Developer",
+  specialty: "Frontend Development",
+  passion: "Creating amazing user experiences",
+  tech: ["React", "JavaScript", "CSS3"]
+};
+
+function buildProject() {
+  return cleanCode + creativeDesign;
+}</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">More Than Just a Developer</h2>
+        <div class="about-content">
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="card-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3>My Work Ethic</h3>
+              <ul>
+                <li>Clean, maintainable code</li>
+                <li>Attention to detail</li>
+                <li>Deadline-oriented</li>
+                <li>Continuous improvement</li>
+              </ul>
+            </div>
+
+            <div class="about-card">
+              <div class="card-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h3>My Passions</h3>
+              <ul>
+                <li>Designing user-friendly interfaces</li>
+                <li>Automation and productivity tools</li>
+                <li>Building responsive and web applications</li>
+                <li>AI and machine learning</li>
+              </ul>
+            </div>
+
+            <div class="about-card">
+              <div class="card-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h3>My Learning Path</h3>
+              <ul>
+                <li>Currently learning: Next.js 14 concepts</li>
+                <li>Next goal: Deep dive into TypeScript</li>
+                <li>
+                  Certifications: Frontend Development Intern at Route Academy,
+                  Web Applications Development Intern at ASU
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-html5"></i>
+            </div>
+            <h3>HTML5</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="95"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <h3>CSS3</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-js-square"></i>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Intermediate</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="75"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-js-square" style="color: #3178c6"></i>
+            </div>
+            <h3>TypeScript</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-react"></i>
+            </div>
+            <h3>React</h3>
+            <p>Intermediate</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="70"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Next.js 14</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="80"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-figma"></i>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>Intermediate</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="65"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fas fa-wind"></i>
+            </div>
+            <h3>Tailwind CSS</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="88"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fab fa-bootstrap"></i>
+            </div>
+            <h3>Bootstrap</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h3>REST APIs</h3>
+            <p>Advanced</p>
+            <div class="skill-bar">
+              <div class="skill-progress" data-level="85"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/pro1.webp"
+                alt="E-commerce Website"
+                class="project-img"
+              />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>E-commerce Website</h3>
+                <span class="project-badge">Full Stack</span>
+              </div>
+              <p class="project-description">
+                A fully responsive E-Commerce web application. The project
+                includes multiple pages such as Home, Products, Product Details,
+                Cart, and Orders. It uses React Router for navigation between
+                pages and Axios for fetching data.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Axios</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/food.png"
+                alt="Food Delivery App"
+                class="project-img"
+              />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Food Delivery App</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                Foodie is a modern, responsive food delivery website. It
+                features a sleek design with dark/light mode toggle, smooth
+                animations, and a fully functional user interface.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Next.js 14</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">React</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/movies.jpg"
+                alt="Movies App"
+                class="project-img"
+              />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Movies App</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                A responsive web application for browsing and discovering movies
+                and TV shows. Users can view details, explore upcoming movies,
+                add items to their list, and navigate smoothly between pages.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">TMDB API</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/furnniStore.jpg"
+                alt="Movies App"
+                class="project-img"
+              />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>FurniStore App</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                A fully responsive furniture e-commerce website built with
+                Next.js 14, React, and Tailwind CSS. Features a sleek design,
+                smooth animations, and optimal user experience for furniture
+                shopping.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Next.js 14</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <!-- <span class="tech-tag">Framer Motion</span> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/bakery.jpg"
+                alt="FurniStore App"
+                class="project-img"
+              />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Bakery App</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                This is a responsive landing page for a bakery, designed and
+                developed using HTML and CSS. The page showcases the bakery’s
+                identity, services, location, and contact information in a
+                visually appealing layout
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+              </div>
+            </div>
+          </div>
+          <!-- Project 6 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="images/games.jpg"
+                alt="Bakery App"
+                class="project-img"
+              />
+              class="project-img" />
+              <!-- links of github -->
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3>Games App</h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p class="project-description">
+                Developed an interactive Games Listing Website. The app fetches
+                data from a gaming API to display trending games, filter by
+                categories, and view game details. It offers a responsive UI and
+                smooth interaction for users.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Let's work together</h3>
+            <p>
+              I'm always interested in new opportunities and exciting projects.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>doaahassanein418@gmail.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+123 456 7890</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Egypt, Cairo</span>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2023 Your Name. All rights reserved.</p>
+        <p><a href="#contact">Contact Me</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
